@@ -1,4 +1,6 @@
-# Libraries
+# Building Exchange Engine
+
+## Libraries
 - libev
 - libmpdec
 - libtool
@@ -7,7 +9,7 @@
 - libhiredis
 - libkafka
 
-# Data Storage
+## Data Storage
 - mysql
 - redis
 - kafka
